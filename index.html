@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaundryKu — Studi Kasus Perancangan UI/UX | Putri Kusuma</title>
+  <meta name="description" content="Portofolio studi kasus perancangan UI/UX LaundryKu: aplikasi pencatatan cucian kiloan, satuan, antar-jemput, dan nota digital untuk usaha laundry rumahan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="nav-wrap">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a href="#hero" class="brand">
+        <span class="brand-mark" aria-hidden="true">💧</span>
+        <span>LaundryKu</span>
+      </a>
+      <div class="nav-links">
+        <a href="#profil">Profil</a>
+        <a href="#empathize">Empathize</a>
+        <a href="#define">Define</a>
+        <a href="#ideate">Ideate</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#test">Test</a>
+        <a href="#refleksi">Refleksi</a>
+      </div>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-theme" type="button" aria-label="Ganti tema gelap/terang">DARK</button>
+        <a href="#prototipe" class="btn btn-primary btn-sm">Coba Prototipe</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Proyek UAS Perancangan UI/UX · TRPL Semester 3</span>
+        <h1>Pencatatan <span class="serif-em">Laundry Digital</span> yang Ringkas &amp; Anti Tertukar.</h1>
+        <p class="lead">
+          <strong>LaundryKu</strong> adalah aplikasi pencatatan operasional khusus pemilik usaha laundry rumahan — mencakup form cuci kiloan &amp; satuan, jadwal antar-jemput, pelacakan status cucian, hingga cetak nota digital secara otomatis.
+        </p>
+        <div class="hero-cta">
+          <a href="#prototipe" class="btn btn-primary">Coba Prototipe Figma</a>
+          <a href="#profil" class="btn btn-outline">Baca Studi Kasus ↓</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card"><strong>5 Fase</strong><span>Design Thinking</span></div>
+          <div class="stat-card"><strong>23 Layar</strong><span>Lengkap di Figma</span></div>
+          <div class="stat-card"><strong>4 Modul</strong><span>Akun, Form, Status, Nota</span></div>
+        </div>
+      </div>
+
+      <div class="hero-phones">
+        <div class="phone-frame" data-zoom data-caption="05 · Homepage — Ringkasan operasional harian & tombol cepat Cucian Baru">
+          <img src="assets/screens/05-homepage.png" alt="Homepage LaundryKu" />
+          <div class="phone-caption">05 · Homepage</div>
+        </div>
+        <div class="phone-frame phone-back" data-zoom data-caption="09 · Daftar Cucian — Pantau status Masuk, Selesai, dan Diantar">
+          <img src="assets/screens/09-daftar-cucian.png" alt="Daftar Cucian LaundryKu" />
+          <div class="phone-caption">09 · Daftar Cucian</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 / PROFIL PROYEK -->
+  <section id="profil" class="section">
+    <div class="container">
+      <span class="sec-num">01 / Profil Proyek</span>
+      <h2 class="sec-title">Mengatasi <span class="serif-em">Nota Manual</span> &amp; Cucian Tertukar.</h2>
+      <p class="sec-lead">
+        Banyak pemilik laundry rumahan masih mengandalkan ingatan atau nota kertas seadanya. Saat barang satuan baru ditemukan di tengah pengerjaan, nota harus dibuat ulang, pakaian berisiko tertukar, dan pemilik kesulitan beralih ke aplikasi kasir yang terlalu rumit.
+      </p>
+
+      <div class="grid-4" style="margin-bottom: 24px;">
+        <div class="card"><div class="meta-label">Mahasiswa</div><div class="meta-val">Putri Kusuma</div></div>
+        <div class="card"><div class="meta-label">Program Studi</div><div class="meta-val">TRPL · Semester 3</div></div>
+        <div class="card"><div class="meta-label">Target Pengguna</div><div class="meta-val">UMKM Laundry Rumahan</div></div>
+        <div class="card"><div class="meta-label">Metode &amp; Tools</div><div class="meta-val">Design Thinking · Figma</div></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-soft">
+          <h3>🧺 Pencatatan Kiloan, Satuan &amp; Antar-Jemput</h3>
+          <p>Memisahkan input cuci kiloan (otomatis hitung harga per kg) dengan barang satuan (sprei, selimut, jaket) beserta ringkasan harga sebelum disimpan, plus form alamat &amp; jadwal antar-jemput.</p>
+          <div class="pill-list">
+            <span class="pill">Cuci Kiloan</span>
+            <span class="pill">Cuci Satuan</span>
+            <span class="pill">Antar-Jemput</span>
+            <span class="pill">Hitung Otomatis</span>
+          </div>
+        </div>
+        <div class="card card-soft">
+          <h3>🧾 Pelacakan Status &amp; Nota Digital</h3>
+          <p>Setiap cucian tercatat rapi berdasarkan status (<strong>Masuk</strong>, <strong>Selesai</strong>, <strong>Diantar</strong>) lengkap dengan layar empty state, daftar nota, detail nota, hingga konfirmasi <strong>Nota Tercetak</strong>.</p>
+          <div class="pill-list">
+            <span class="pill">Filter Status Cucian</span>
+            <span class="pill">Daftar &amp; Detail Nota</span>
+            <span class="pill">Cetak Nota</span>
+            <span class="pill">Layar Panduan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / EMPATHIZE -->
+  <section id="empathize" class="section">
+    <div class="container">
+      <span class="sec-num">02 / Empathize</span>
+      <h2 class="sec-title">Wawancara Lapangan <span class="serif-em">4 Pemilik Laundry</span>.</h2>
+      <p class="sec-lead">
+        Riset dilakukan melalui wawancara langsung dengan 4 pengelola usaha laundry rumahan untuk memahami alur kerja dari terima cucian, pencatatan nota, pengerjaan, hingga pengantaran dan pembayaran.
+      </p>
+
+      <div class="grid-4" style="margin-bottom: 24px;">
+        <div class="card"><h3>Bu Sri Utami</h3><p>Menangani operasional harian &amp; pembagian kerja karyawan; butuh pencatatan pesanan masuk yang seragam agar tidak ada cucian terlewat.</p></div>
+        <div class="card"><h3>Bu Pujiati</h3><p>Menyediakan beragam layanan &amp; harga; membutuhkan tampilan pilihan layanan dan harga yang jelas agar mudah dihitung cepat.</p></div>
+        <div class="card"><h3>Bu Tini</h3><p>Buka 07.00–21.00 di rumah, kerjakan sendiri, khawatir salah pencet di sistem digital dan sering membuat ulang nota saat ada barang satuan.</p></div>
+        <div class="card"><h3>Bu Yani</h3><p>Melayani permintaan kilat &amp; antar-jemput (sering lewat WA setelah magrib); fokus menyelesaikan pesanan sesuai estimasi waktu.</p></div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-soft"><h3>📝 Nota Tidak Konsisten</h3><p>Pemilik tidak selalu membuat nota untuk pelanggan langganan, lalu harus menulis ulang nota ketika menemukan barang satuan di tengah cucian.</p></div>
+        <div class="card card-soft"><h3>👕 Risiko Cucian Tertukar</h3><p>Tanpa pelacakan status Masuk → Selesai → Diantar yang jelas, pakaian antar-pelanggan berisiko tertukar atau lupa diantar.</p></div>
+        <div class="card card-soft"><h3>📱 Takut Aplikasi Rumit</h3><p>Pemilik laundry rumahan khawatir salah pencet harga dan enggan belajar aplikasi kasir besar yang terlalu banyak menu kompleks.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / DEFINE -->
+  <section id="define" class="section">
+    <div class="container">
+      <span class="sec-num">03 / Define</span>
+      <h2 class="sec-title">Sintesis Masalah &amp; <span class="serif-em">How Might We</span>.</h2>
+      <p class="sec-lead">
+        Temuan dari 4 wawancara disintesis ke dalam Affinity Diagram, dianalisis terhadap kompetitor kasir laundry melalui Competitive Analysis, lalu dirumuskan menjadi Problem Statement &amp; 5 pertanyaan How Might We.
+      </p>
+
+      <div class="grid-2" style="margin-bottom: 24px;">
+        <div class="figure-card">
+          <div class="figure-img-wrap" data-zoom data-caption="Gambar 3.1 — Affinity Diagram (Pengelompokan Temuan 4 Narasumber)">
+            <img src="assets/research/affinity.png" alt="Affinity Diagram LaundryKu" loading="lazy" />
+            <span class="zoom-hint">Perbesar ⤢</span>
+          </div>
+          <div class="figure-body">
+            <strong>Gambar 3.1 · Affinity Diagram</strong>
+            <p>Pengelompokan insight dari Bu Tini, Bu Yani, Bu Sri Utami, dan Bu Pujiati ke dalam 5 kategori utama termasuk Efisiensi Operasional &amp; Kesiapan Digital.</p>
+          </div>
+        </div>
+
+        <div class="figure-card">
+          <div class="figure-img-wrap" data-zoom data-caption="Gambar 3.2 — Competitive Analysis Aplikasi Kasir Laundry">
+            <img src="assets/research/competitive.png" alt="Competitive Analysis LaundryKu" loading="lazy" />
+            <span class="zoom-hint">Perbesar ⤢</span>
+          </div>
+          <div class="figure-body">
+            <strong>Gambar 3.2 · Competitive Analysis</strong>
+            <p>Evaluasi kompetitor laundry digital (multi-cabang, nota WhatsApp, aktivitas kasir) untuk menemukan solusi yang jauh lebih sederhana bagi laundry rumahan.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <h3>Problem Statement Utama</h3>
+        <p>Pemilik laundry rumahan membutuhkan sistem pencatatan cucian kiloan, satuan, antar-jemput, dan nota digital yang sangat sederhana serta ramah pemula, agar setiap pesanan tercatat lengkap sejak masuk tanpa risiko salah hitung atau cucian tertukar.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="hmw-card"><span class="hmw-tag">HMW 1 · Pencatatan Masuk</span><p>Bagaimana membantu pemilik laundry mencatat setiap cucian yang masuk secara lengkap sejak awal tanpa terasa merepotkan?</p></div>
+        <div class="hmw-card"><span class="hmw-tag">HMW 2 · Anti Tertukar</span><p>Bagaimana membantu pemilik laundry memastikan cucian pelanggan tidak tertukar atau terlewat di tiap tahap pengerjaan?</p></div>
+        <div class="hmw-card"><span class="hmw-tag">HMW 3 · Transparansi Harga</span><p>Bagaimana menampilkan ringkasan harga otomatis (Reguler, Ekstra, Kilat) sebelum disimpan lengkap dengan tombol ubah jika salah pencet?</p></div>
+        <div class="hmw-card"><span class="hmw-tag">HMW 4 · Ramah Pemula</span><p>Bagaimana merancang sistem digital yang tidak ribet bagi pemilik laundry yang kurang akrab dengan aplikasi kasir kompleks?</p></div>
+        <div class="hmw-card"><span class="hmw-tag">HMW 5 · Antar-Jemput</span><p>Bagaimana membantu pemilik mengelola pesanan, pembayaran, dan jadwal antar-jemput secara teratur?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / IDEATE -->
+  <section id="ideate" class="section">
+    <div class="container">
+      <span class="sec-num">04 / Ideate &amp; Architecture</span>
+      <h2 class="sec-title">Flowchart, <span class="serif-em">Wireframe</span> &amp; Wireflow.</h2>
+      <p class="sec-lead">
+        Sebelum masuk ke tahap desain visual, seluruh alur aplikasi (1. Cucian Baru, 2. Nota, 3. Daftar Cucian &amp; Status) dipetakan ke dalam Flowchart, Wireframe, dan Wireflow lengkap beserta cabang kondisi error dan kosong.
+      </p>
+
+      <div class="figure-card" style="margin-bottom: 22px;">
+        <div class="figure-img-wrap" data-zoom data-caption="Gambar 4.1 — Flowchart Aplikasi Pencatatan LaundryKu">
+          <img src="assets/research/flowchart.png" alt="Flowchart LaundryKu" loading="lazy" />
+          <span class="zoom-hint">Perbesar ⤢</span>
+        </div>
+        <div class="figure-body">
+          <strong>Gambar 4.1 · Flowchart Sistem LaundryKu</strong>
+          <p>Alur keputusan menyeluruh dari registrasi/login, pencatatan cucian kiloan &amp; satuan, antar-jemput, status cucian, hingga pencetakan nota.</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="figure-card">
+          <div class="figure-img-wrap" data-zoom data-caption="Gambar 4.2 — Low-Fidelity Wireframe LaundryKu">
+            <img src="assets/research/wireframe.png" alt="Wireframe LaundryKu" loading="lazy" />
+            <span class="zoom-hint">Perbesar ⤢</span>
+          </div>
+          <div class="figure-body">
+            <strong>Gambar 4.2 · Wireframe</strong>
+            <p>Kerangka tata letak form kiloan/satuan, counter jumlah barang (sprei, selimut), daftar cucian, dan nota.</p>
+          </div>
+        </div>
+
+        <div class="figure-card">
+          <div class="figure-img-wrap" data-zoom data-caption="Gambar 4.3 — Wireflow Interaksi Antar Layar LaundryKu">
+            <img src="assets/research/wireflow.png" alt="Wireflow LaundryKu" loading="lazy" />
+            <span class="zoom-hint">Perbesar ⤢</span>
+          </div>
+          <div class="figure-body">
+            <strong>Gambar 4.3 · Wireflow Lengkap</strong>
+            <p>Pemetaan alur navigasi detail antar layar termasuk validasi data, opsi antar-jemput (Ya/Tidak), dan status nota.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 / PROTOTYPE -->
+  <section id="prototype" class="section">
+    <div class="container">
+      <span class="sec-num">05 / Prototype</span>
+      <h2 class="sec-title">UI Kit, <span class="serif-em">23 Layar</span> &amp; Prototipe Figma.</h2>
+      <p class="sec-lead">
+        Menggunakan palet warna <strong>Biru Bersih (#1D63D8)</strong> yang identik dengan kesegaran laundry, tipografi <strong>Plus Jakarta Sans</strong> yang tegas dan mudah dibaca, serta komponen UI Kit lengkap.
+      </p>
+
+      <div class="figure-card" style="margin-bottom: 22px;">
+        <div class="figure-img-wrap tall" data-zoom data-caption="Gambar 5.1 — UI Kit LaundryKu (Color Palette, Typography, Icons, Components & Logo)">
+          <img src="assets/research/uikit.png" alt="UI Kit LaundryKu" loading="lazy" />
+          <span class="zoom-hint">Klik untuk perbesar ⤢</span>
+        </div>
+        <div class="figure-body">
+          <strong>Gambar 5.1 · UI Kit LaundryKu</strong>
+          <p>Skala warna Primary Blue, Neutral Slate, Secondary Teal, Accent Red, hierarki Heading &amp; Body Plus Jakarta Sans, 20+ ikon, input states (default/focus/error), dan tombol.</p>
+          <div class="swatches">
+            <div class="swatch"><span class="swatch-dot" style="background:#1D63D8"></span><div><span>Primary Blue</span><small>#1D63D8</small></div></div>
+            <div class="swatch"><span class="swatch-dot" style="background:#0F172A"></span><div><span>Neutral Dark</span><small>#0F172A</small></div></div>
+            <div class="swatch"><span class="swatch-dot" style="background:#0D9488"></span><div><span>Secondary Teal</span><small>#0D9488</small></div></div>
+            <div class="swatch"><span class="swatch-dot" style="background:#DC2626"></span><div><span>Accent Error</span><small>#DC2626</small></div></div>
+            <div class="swatch"><span class="swatch-dot" style="background:#F8FAFD"></span><div><span>Canvas Light</span><small>#F8FAFD</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screen Gallery -->
+      <div id="screen-gallery" style="margin-top: 52px;">
+        <h3 style="font-size: 24px; margin-bottom: 8px;">Galeri Layar <span class="serif-em">High-Fidelity</span></h3>
+        <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 20px;">Filter layar berdasarkan modul aplikasi LaundryKu, atau klik gambar untuk memperbesar.</p>
+
+        <div class="gallery-tabs" role="tablist">
+          <button class="tab-btn active" data-filter="all" type="button">Semua Layar (14)</button>
+          <button class="tab-btn" data-filter="auth" type="button">Akun &amp; Panduan (4)</button>
+          <button class="tab-btn" data-filter="form" type="button">Beranda &amp; Form (4)</button>
+          <button class="tab-btn" data-filter="status" type="button">Status &amp; Nota (6)</button>
+        </div>
+
+        <div class="screen-grid">
+          <div class="screen-item" data-cat="auth" data-zoom data-caption="01 · Selamat Datang — Layar pembuka LaundryKu"><img src="assets/screens/01-selamat-datang.png" alt="Selamat Datang" loading="lazy" /><div class="screen-code">01 · AKUN</div><div class="screen-name">Selamat Datang</div><div class="screen-desc">Layar awal &amp; tombol Masuk / Daftar.</div></div>
+          <div class="screen-item" data-cat="auth" data-zoom data-caption="02 · Register — Buat akun usaha laundry"><img src="assets/screens/02-register.png" alt="Register" loading="lazy" /><div class="screen-code">02 · AKUN</div><div class="screen-name">Register</div><div class="screen-desc">Pendaftaran akun kasir/pemilik laundry.</div></div>
+          <div class="screen-item" data-cat="auth" data-zoom data-caption="03 · Login — Masuk ke akun laundry"><img src="assets/screens/03-login.png" alt="Login" loading="lazy" /><div class="screen-code">03 · AKUN</div><div class="screen-name">Login</div><div class="screen-desc">Masuk dengan email &amp; kata sandi.</div></div>
+          <div class="screen-item" data-cat="auth" data-zoom data-caption="04 · Layar Panduan — Panduan singkat ramah pemula"><img src="assets/screens/04-panduan.png" alt="Layar Panduan" loading="lazy" /><div class="screen-code">04 · AKUN</div><div class="screen-name">Layar Panduan</div><div class="screen-desc">Panduan penggunaan aplikasi bagi pemula.</div></div>
+
+          <div class="screen-item" data-cat="form" data-zoom data-caption="05 · Homepage — Dashboard utama LaundryKu"><img src="assets/screens/05-homepage.png" alt="Homepage" loading="lazy" /><div class="screen-code">05 · FORM</div><div class="screen-name">Homepage</div><div class="screen-desc">Ringkasan cucian &amp; menu utama.</div></div>
+          <div class="screen-item" data-cat="form" data-zoom data-caption="06 · Form Cuci Kiloan — Input berat & layanan kiloan"><img src="assets/screens/06-cuci-kiloan.png" alt="Form Cuci Kiloan" loading="lazy" /><div class="screen-code">06 · FORM</div><div class="screen-name">Form Cuci Kiloan</div><div class="screen-desc">Pencatatan berat, layanan &amp; harga otomatis.</div></div>
+          <div class="screen-item" data-cat="form" data-zoom data-caption="07 · Form Cuci Satuan — Tambah item satuan seperti sprei & selimut"><img src="assets/screens/07-cuci-satuan.png" alt="Form Cuci Satuan" loading="lazy" /><div class="screen-code">07 · FORM</div><div class="screen-name">Form Cuci Satuan</div><div class="screen-desc">Pilih item satuan dengan tombol counter.</div></div>
+          <div class="screen-item" data-cat="form" data-zoom data-caption="08 · Form Antar-Jemput — Input alamat & jadwal penjemputan"><img src="assets/screens/08-antar-jemput.png" alt="Form Antar Jemput" loading="lazy" /><div class="screen-code">08 · FORM</div><div class="screen-name">Form Antar-Jemput</div><div class="screen-desc">Alamat penjemputan &amp; jadwal antar.</div></div>
+
+          <div class="screen-item" data-cat="status" data-zoom data-caption="09 · Daftar Cucian — Semua pesanan aktif dengan filter status"><img src="assets/screens/09-daftar-cucian.png" alt="Daftar Cucian" loading="lazy" /><div class="screen-code">09 · STATUS</div><div class="screen-name">Daftar Cucian</div><div class="screen-desc">Daftar cucian aktif &amp; filter status.</div></div>
+          <div class="screen-item" data-cat="status" data-zoom data-caption="09b · Daftar Cucian Selesai — Filter pesanan yang siap diambil"><img src="assets/screens/10-cucian-selesai.png" alt="Daftar Cucian Selesai" loading="lazy" /><div class="screen-code">09B · STATUS</div><div class="screen-name">Cucian Selesai</div><div class="screen-desc">Pesanan selesai siap ambil/antar.</div></div>
+          <div class="screen-item" data-cat="status" data-zoom data-caption="09c · Daftar Cucian Diantar — Filter pesanan dalam pengantaran"><img src="assets/screens/11-cucian-diantar.png" alt="Daftar Cucian Diantar" loading="lazy" /><div class="screen-code">09C · STATUS</div><div class="screen-name">Cucian Diantar</div><div class="screen-desc">Pantau pesanan yang sedang diantar.</div></div>
+          <div class="screen-item" data-cat="status" data-zoom data-caption="10 · List Nota — Riwayat seluruh nota transaksi"><img src="assets/screens/12-list-nota.png" alt="List Nota" loading="lazy" /><div class="screen-code">10 · NOTA</div><div class="screen-name">List Nota</div><div class="screen-desc">Riwayat nota &amp; status pembayaran.</div></div>
+          <div class="screen-item" data-cat="status" data-zoom data-caption="11 · Detail Nota — Rincian item, total harga & status"><img src="assets/screens/13-detail-nota.png" alt="Detail Nota" loading="lazy" /><div class="screen-code">11 · NOTA</div><div class="screen-name">Detail Nota</div><div class="screen-desc">Rincian cucian, biaya &amp; tombol cetak.</div></div>
+          <div class="screen-item" data-cat="status" data-zoom data-caption="11d · Nota Tercetak — Konfirmasi cetak nota berhasil"><img src="assets/screens/14-nota-tercetak.png" alt="Nota Tercetak" loading="lazy" /><div class="screen-code">11D · NOTA</div><div class="screen-name">Nota Tercetak</div><div class="screen-desc">Konfirmasi nota berhasil dicetak/dibagikan.</div></div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE FIGMA PROTOTYPE EMBED -->
+      <div id="prototipe" style="margin-top: 64px; scroll-margin-top: 100px;">
+        <h2 class="sec-title">Uji Coba <span class="serif-em">Prototipe Interaktif</span> Figma.</h2>
+        <p class="sec-lead" style="margin-bottom: 24px;">
+          Anda dapat mencoba langsung seluruh alur 23 layar LaundryKu (Selamat Datang, Register/Login, Layar Panduan, Form Kiloan/Satuan, Antar-Jemput, Daftar Cucian, hingga Cetak Nota) pada jendela Figma di bawah ini.
+        </p>
+
+        <div class="proto-card">
+          <iframe
+            class="proto-frame"
+            title="Prototipe Interaktif LaundryKu di Figma"
+            src="https://embed.figma.com/proto/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=108-2&amp;starting-point-node-id=108%3A2&amp;scaling=scale-down&amp;content-scaling=responsive&amp;show-proto-sidebar=0&amp;embed-host=share"
+            allowfullscreen>
+          </iframe>
+          <div class="proto-actions">
+            <a class="btn btn-primary" href="https://www.figma.com/proto/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=108-2&amp;starting-point-node-id=108%3A2&amp;scaling=scale-down&amp;content-scaling=responsive" target="_blank" rel="noopener">
+              Buka Prototipe Layar Penuh ↗
+            </a>
+            <a class="btn btn-outline" href="https://www.figma.com/design/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=0-1" target="_blank" rel="noopener">
+              Buka File Desain &amp; UI Kit Figma ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 / TEST & ITERASI -->
+  <section id="test" class="section">
+    <div class="container">
+      <span class="sec-num">06 / Test &amp; Edge Cases</span>
+      <h2 class="sec-title">Cakupan <span class="serif-em">Validasi</span> &amp; Kondisi Khusus.</h2>
+      <p class="sec-lead">
+        Desain LaundryKu tidak hanya mencakup alur normal (<em>happy path</em>), tetapi juga menangani kondisi error, form kosong, dan perubahan status secara menyeluruh agar ramah bagi pengguna pemula.
+      </p>
+
+      <div class="grid-4" style="margin-bottom: 28px;">
+        <div class="stat-card"><strong>23</strong><span>Layar High-Fidelity</span></div>
+        <div class="stat-card"><strong>4</strong><span>Narasumber Laundry</span></div>
+        <div class="stat-card"><strong>5</strong><span>Pertanyaan HMW</span></div>
+        <div class="stat-card"><strong>6+</strong><span>Layar Error &amp; Empty State</span></div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Skenario Uji</th><th>Potensi Kendala (Before)</th><th>Solusi di Desain (After)</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Validasi Akun</strong></td>
+              <td>Pengguna salah ketik email/sandi tanpa pesan kesalahan yang jelas.</td>
+              <td><span class="badge-after">Terverifikasi</span> Disediakan layar khusus <strong>02b-Register-Error</strong> &amp; <strong>03b-Login-Error</strong> dengan sorotan merah dan petunjuk perbaikan.</td>
+            </tr>
+            <tr>
+              <td><strong>Item Satuan &amp; Daftar Kosong</strong></td>
+              <td>Layar terlihat blank membingungkan saat belum ada cucian atau barang satuan.</td>
+              <td><span class="badge-after">Terverifikasi</span> Disediakan empty state <strong>07b-Form-Satuan-Kosong</strong> &amp; <strong>09d-Daftar-Cucian-Kosong</strong> yang memandu langkah berikutnya.</td>
+            </tr>
+            <tr>
+              <td><strong>Opsi Antar-Jemput</strong></td>
+              <td>Data alamat &amp; jam penjemputan sering tercecer di chat WhatsApp.</td>
+              <td><span class="badge-after">Terverifikasi</span> Alur cabang <strong>06b-Form-Kiloan-Antar-Jemput-Ya</strong> langsung terhubung ke <strong>08-Form-Antar-Jemput</strong>.</td>
+            </tr>
+            <tr>
+              <td><strong>Pelacakan Status Nota</strong></td>
+              <td>Pemilik sulit membedakan nota cucian yang baru masuk, selesai, atau sedang diantar.</td>
+              <td><span class="badge-after">Terverifikasi</span> Detail nota dipisah jelas per status (<strong>11a Masuk</strong>, <strong>11b Selesai</strong>, <strong>11c Diantar</strong>) hingga <strong>11d Nota Tercetak</strong>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 / REFLEKSI -->
+  <section id="refleksi" class="section">
+    <div class="container">
+      <span class="sec-num">07 / Refleksi &amp; Hasil Akhir</span>
+      <h2 class="sec-title">Pembelajaran &amp; <span class="serif-em">Pengembangan</span> Selanjutnya.</h2>
+      <div class="grid-3">
+        <div class="card"><h3>💡 Kesederhanaan untuk UMKM</h3><p>Wawancara dengan pemilik laundry rumahan membuktikan bahwa antarmuka yang ringkas dan bebas istilah rumit jauh lebih diterima dibanding fitur kasir yang terlalu kompleks.</p></div>
+        <div class="card"><h3>🧩 Siap Kondisi Nyata</h3><p>Melengkapi 23 layar dengan state error, empty state, dan panduan awal membuat prototipe siap langsung diimplementasikan ke tahap pengembangan kode.</p></div>
+        <div class="card"><h3>🚀 Pengembangan Berikutnya</h3><p>Integrasi cetak struk Bluetooth thermal, kirim nota otomatis ke WhatsApp pelanggan, serta rekap laporan pemasukan bulanan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a class="btn btn-primary btn-sm" href="https://www.figma.com/proto/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=108-2&amp;starting-point-node-id=108%3A2&amp;scaling=scale-down&amp;content-scaling=responsive" target="_blank" rel="noopener">Prototipe Interaktif Figma ↗</a>
+        <a class="btn btn-outline btn-sm" href="https://www.figma.com/design/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=0-1" target="_blank" rel="noopener">UI Kit &amp; Desain Figma ↗</a>
+        <a class="btn btn-outline btn-sm" href="https://www.figma.com/design/S0CPFiDxlBRh2nfr38auCB/Untitled?node-id=118-1274" target="_blank" rel="noopener">File Riset Design Thinking ↗</a>
+      </div>
+      <p>&copy; 2026 <strong>Putri Kusuma</strong> · Studi Kasus Perancangan UI/UX <strong>LaundryKu</strong> · TRPL Semester 3</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau gambar">
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+    <img id="lightboxImg" src="" alt="Pratinjau layar" />
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
